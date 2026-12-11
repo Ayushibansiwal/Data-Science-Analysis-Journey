@@ -1,0 +1,21 @@
+Employee_ID,Name,City,Age,Gender,Joining_Date,Salary,Status
+101,Aarav,Delhi,24.0,Male,2026-01-05,52000,Active
+102,Meera,Mumbai,22.0,Female,,48000,active
+103,Kabir,Bengaluru,,Male,2026-01-07,61000,ACTIVE
+104,Isha,delhi,25.0,female,2026-01-08,55000,Active
+105,Rohan,Pune,27.0,Male,2026-01-09,,Inactive
+106,Anaya,Mumbai ,23.0,Female,2026-01-10,50000,active 
+107,Vihaan,Chennai,26.0,Male,2026-01-11,58000,Inactive
+108,Sara,,24.0,Female,2026-01-12,53000,Active
+109,Arjun,Pune,28.0,Male,2026-01-13,65000,Active
+110,Diya,Kolkata,21.0,Female,2026-01-14,45000,inactive
+111,Kabir,Bengaluru,,Male,2026-01-07,61000,ACTIVE
+112,Neha,Hyderabad,24.0,Female,2026-01-16,51000,
+113,Yash,Delhi,29.0,male,2026-01-17,70000,Active
+114,Tara,Chennai,22.0,,2026-01-18,47000,Inactive
+115,Aditya,Pune,26.0,Male,2026-01-19,59000,INACTIVE
+116,Kiara,Mumbai,23.0,Female,2026-01-20,52000,Active
+117,Reyansh,Hyderabad,25.0,Male,2026-01-21,62000,Actve
+118,Myra,Kolkata,20.0,Female,2026-01-22,44000,Inactive
+119,Aarav ,Delhi ,24.0,male,2026-01-05,52000,Active
+120,Zoya,Jaipur,23.0,Female,,49000,Active
